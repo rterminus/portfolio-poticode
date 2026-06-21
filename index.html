@@ -1,0 +1,187 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rterminus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body
+    class="bg-background text-foreground flex flex-col items-center font-sans"
+  >
+    <nav
+      class="border-b-border bg-background sticky top-0 z-10 flex h-20 w-full items-center justify-between border-b px-16 py-5"
+    >
+      <h2 class="text-accent font-mono text-2xl font-extrabold">rterminus</h2>
+      <div class="flex items-center gap-6">
+        <button
+          id="theme-toggle"
+          class="hover:text-subtle cursor-pointer transition-colors"
+        >
+          <svg
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+            ></path>
+          </svg>
+        </button>
+        <button
+          id="menu-btn"
+          class="hover:text-subtle cursor-pointer transition-colors"
+        >
+          <svg
+            class="h-8 w-8"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <div
+      id="overlay"
+      class="pointer-events-none fixed inset-0 z-40 bg-black/50 opacity-0 transition-opacity duration-300"
+    ></div>
+    <aside
+      id="sidebar"
+      class="bg-card border-border fixed inset-y-0 top-0 left-0 z-50 flex h-full w-64 -translate-x-full flex-col justify-between border-r transition-transform duration-300"
+    >
+      <div class="flex flex-1 flex-col">
+        <div
+          class="border-border flex h-20 items-center justify-between border-b px-5"
+        >
+          <h2 class="text-accent font-mono text-xl font-bold">rterminus</h2>
+          <button
+            id="close-btn"
+            class="hover:text-accent cursor-pointer transition-colors"
+          >
+            <svg
+              class="h-6 w-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M6 18L18 6M6 6l12 12"
+              ></path>
+            </svg>
+          </button>
+        </div>
+        <div class="flex flex-col gap-2 p-5">
+          <a
+            href="#projects"
+            class="text-foreground hover:bg-background hover:text-accent rounded-lg px-4 py-3 font-bold transition-all"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="text-foreground hover:bg-background hover:text-accent rounded-lg px-4 py-3 font-bold transition-all"
+            >Contact</a
+          >
+        </div>
+      </div>
+      <div class="border-border text-muted border-t p-5 text-sm">
+        IT student at UFRN
+      </div>
+    </aside>
+    <main class="flex w-full flex-col items-center justify-center">
+      <header
+        class="flex min-h-[calc(100vh-80px)] w-full flex-col items-center justify-center gap-7 text-center"
+      >
+        <div
+          class="flex flex-col items-center justify-center gap-10 text-center"
+        >
+          <img
+            class="w-36 rounded-full object-cover"
+            src="./assets/rterminus_icon.png"
+          />
+          <h1 class="text-5xl font-bold">Renan Pontes</h1>
+        </div>
+        <div class="text-muted flex flex-col items-center justify-center gap-5">
+          <h3 class="text-3xl font-bold">
+            Information Technology student at UFRN
+          </h3>
+          <p class="text-subtle text-xl italic">
+            "All that is gold does not glitter, not all those who wander are
+            lost."
+          </p>
+          <a
+            href="#projects"
+            class="bg-accent text-background hover:bg-accent/90 mt-3 rounded-xl px-8 py-3 font-bold transition-colors"
+          >
+            View Projects
+          </a>
+        </div>
+      </header>
+      <section
+        id="projects"
+        class="mb-36 flex w-full max-w-375 scroll-mt-28 flex-col items-center justify-center gap-12 px-5 text-center"
+      >
+        <h2 class="text-center text-3xl font-bold">Projects</h2>
+        <section
+          id="project-grid"
+          class="mx-auto grid w-full gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8"
+        >
+        </section>
+      </section>
+      <section
+        id="contact"
+        class="border-t-border border-b-border flex w-full flex-col items-start justify-center gap-10 border-t border-b px-10 py-20 md:px-20 md:py-40"
+      >
+        <h2 class="text-center text-3xl font-bold">Get in Touch</h2>
+        <div class="">
+          <ul class="flex gap-8">
+            <li>
+              <a
+                class="text-muted hover:text-subtle transition-colors"
+                href="mailto:luizrenanpontes@gmail.com"
+                >Email</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-muted hover:text-subtle transition-colors"
+                href="https://github.com/rterminus"
+                >GitHub</a
+              >
+            </li>
+            <li>
+              <a
+                class="text-muted hover:text-subtle transition-colors"
+                href="https://www.linkedin.com/in/renanspontes/"
+                >LinkedIn</a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer
+      class="text-muted flex w-full flex-row items-center justify-center p-8"
+    >
+      <p>© 2026 Renan Pontes</p>
+    </footer>
+    <script type="module" src="js/darkMode.js"></script>
+    <script type="module" src="js/sidebar.js"></script>
+    <script type="module" src="js/projects.js"></script>
+  </body>
+</html>

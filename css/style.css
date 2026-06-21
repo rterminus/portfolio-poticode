@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Iosevka+Charon+Mono:wght@400;700&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'Iosevka Charon Mono', monospace;
+
+  --color-background: #f8fafc;
+  --color-foreground: #0f172a;
+
+  --color-muted: #64748b;
+  --color-subtle: #94a3b8;
+  --color-border: #cbd5e1;
+  --color-card: #ffffff;
+
+  --color-accent: #334155;
+}
+
+.dark {
+  --color-background: #0f0f0f;
+  --color-foreground: #eeeeee;
+
+  --color-muted: #909090;
+  --color-subtle: #777777;
+  --color-border: #444444;
+  --color-card: #1f1f1f;
+
+  --color-accent: #f1f5f9;
+}
